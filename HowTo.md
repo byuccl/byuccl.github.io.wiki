@@ -4,10 +4,10 @@
 
 Each student should have a name and image:
 
-`
+```yaml
   - name: Andrew Keller
     image: andrew_keller.jpg
-`
+```
 
 The spacing is important.  Make sure it matches the other students.  The ordering doesn't matter, the students will be sorted by name.
 
