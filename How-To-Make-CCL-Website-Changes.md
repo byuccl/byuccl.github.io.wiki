@@ -38,6 +38,26 @@ The news page is configured to only show the 10 most recent events.
 
 2. Upload the images to the [images/news_\<year\>](https://github.com/byuccl/byuccl.github.io/tree/master/images/news_2019) folder.
 
+## Adding papers
+
+1. Edit the [_data/papers.yaml](https://github.com/byuccl/byuccl.github.io/blob/master/_data/papers.yaml) file.
+
+You should include the following fields:
+
+```yaml
+- title: Unified On-Chip Software and Hardware Debug for HLS-Accelerated Programs
+  authors: Matthew Ashcraft, Jeffrey Goeders
+  conference: International Conference on Field-Programmable Technology (FPT)
+  year: 2018
+  abstract: >
+    Modern high-level synthesis (HLS)-based tools allow for the creation of complex systems ...
+  url: ashcraft_fpt18.pdf
+```
+
+For the `conference` field, just include the conference name (like above), not _23rd Annual_ or _2018 International..._.  The ordering of papers in the file doesn't matter.  They will be grouped by year and sorted by title.
+
+2. Upload your paper pdf to the [assets](https://github.com/byuccl/byuccl.github.io/tree/master/assets) folder.
+
 ## Checking that the website works
 
 After you save/commit your changes, the website will automatically build.  Your changes will be available at https://byuccl.github.io/ soon after you save.  In Chrome you may need to press **Ctrl+F5** to fully refresh the page.
