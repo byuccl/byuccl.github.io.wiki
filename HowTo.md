@@ -4,7 +4,8 @@
 
 Each student should have a name and image:
 
-`  - name: Andrew Keller
+`
+  - name: Andrew Keller
     image: andrew_keller.jpg
 `
 
