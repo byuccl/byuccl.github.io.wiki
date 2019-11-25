@@ -39,3 +39,10 @@ The news page is configured to only show the 10 most recent events.
 2. Upload the images to the [images/news_<year>](https://github.com/byuccl/byuccl.github.io/tree/master/images/news_2019) folder.
 
 ## Checking that the website works
+
+After you save/commit your changes, the website will automatically build.  Your changes will be available at https://byuccl.github.io/ soon after you save.  In Chrome you may need to press **Ctrl+F5** to fully refresh the page.
+
+If you don't see your changes, check the latest [commits](https://github.com/byuccl/byuccl.github.io/commits/master).  Your change should have a green checkmark next to it.  If it has a red X, look at your changes and see if you can spot the error.
+
+If the website updates correctly, it will be available at https://ccl.ee.byu.edu/ after about 2 minutes.  You can check the progress of the website copy on the [actions](https://github.com/byuccl/byuccl.github.io/actions) tab.
+
