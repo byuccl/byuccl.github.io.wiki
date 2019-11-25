@@ -46,3 +46,6 @@ If you don't see your changes, check the latest [commits](https://github.com/byu
 
 If the website updates correctly, it will be available at https://ccl.ee.byu.edu/ after about 2 minutes.  You can check the progress of the website copy on the [actions](https://github.com/byuccl/byuccl.github.io/actions) tab.
 
+## Changing the HTML of the website
+
+If you want to make changes to the website layout (not just the YAML data files), please create a pull request.
