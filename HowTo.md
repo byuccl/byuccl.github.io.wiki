@@ -32,7 +32,9 @@ Each event should be formatted as follows.  The spacing is important, make sure 
 
 The date must be in YYYY-MM-DD format.  The `day` is not shown on the page, so it doesn't matter, although you can use it to sort events within the same month.
 
-Each events needs an `event_name` and `date`.  The `description` and `images` are optional.  If you include images, it looks best with 2 or 3.
+Each event needs an `event_name` and `date`.  The `description` and `images` are optional.  If you include images, it looks best with 2 or 3.
+
+The news page is configured to only show the 10 most recent events.
 
 2. Upload the images to the [images/news_<year>](https://github.com/byuccl/byuccl.github.io/tree/master/images/news_2019) folder.
 
