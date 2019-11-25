@@ -36,7 +36,7 @@ Each event needs an `event_name` and `date`.  The `description` and `images` are
 
 The news page is configured to only show the 10 most recent events.
 
-2. Upload the images to the [images/news_<year>](https://github.com/byuccl/byuccl.github.io/tree/master/images/news_2019) folder.
+2. Upload the images to the [images/news_\<year\>](https://github.com/byuccl/byuccl.github.io/tree/master/images/news_2019) folder.
 
 ## Checking that the website works
 
