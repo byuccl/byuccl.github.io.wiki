@@ -1,4 +1,4 @@
-## Adding new students
+## Adding Students
  
 1. Edit the [_data/students.yaml](https://github.com/byuccl/byuccl.github.io/blob/master/_data/students.yaml) file.
 
@@ -13,7 +13,7 @@ The spacing is important.  Make sure it matches the other students.  The orderin
 
 2. Upload the student's image to the [images/students](https://github.com/byuccl/byuccl.github.io/tree/master/images/students) folder.
 
-## Adding new news
+## Adding News Items
 
 1. Edit the [_data/news.yaml](https://github.com/byuccl/byuccl.github.io/blob/master/_data/news.yaml) file.
 
