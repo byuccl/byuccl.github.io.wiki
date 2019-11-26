@@ -68,7 +68,7 @@ If the website updates correctly, it will be available at https://ccl.ee.byu.edu
 
 ### Local Development
 
-If you want to test out the website locally, you can use git to clone this repo, then run ''jekyll serve'' to build and run a local webserver for the website.  You can open the website locally at [http://localhost:4000/](http://localhost:4000/).  Anytime you modify a file, Jekyll will automatically update the local website.
+If you want to test out the website locally, you can use git to clone this repo, then run `jekyll serve` to build and run a local webserver for the website.  You can open the website locally at [http://localhost:4000/](http://localhost:4000/).  Anytime you modify a file, Jekyll will automatically update the local website.
 
 You can install Jekyll using `apt install jekyll` (I've tested on Ubuntu and WSL).
 
