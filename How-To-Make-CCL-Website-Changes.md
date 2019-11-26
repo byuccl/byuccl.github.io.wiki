@@ -71,6 +71,8 @@ You should include the following fields:
   url: https://github.com/byuccl/coast
 ```
 
+The projects page is not sorted.  It will follow the same ordering as the YAML file.
+
 2. You can optionally add images using the same syntax as the news items.  These images should be uploaded to the `images/projects` folder.
 
 ## Checking that the website works
