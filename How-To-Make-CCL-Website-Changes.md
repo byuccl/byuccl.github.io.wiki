@@ -58,6 +58,21 @@ For the `conference` field, just include the conference name (like above), not _
 
 2. Upload your paper pdf to the [assets](https://github.com/byuccl/byuccl.github.io/tree/master/assets) folder.
 
+## Adding Projects
+
+1. Edit the [_data/projects.yaml](https://github.com/byuccl/byuccl.github.io/blob/master/_data/projects.yaml) file.
+
+You should include the following fields:
+
+```yaml
+- name: COAST (COmpiler-Assisted Software fault Tolerance)
+  description: >
+    COAST is a set of compiler tools that provides automated software protection from single-event effects.  Users can ...
+  url: https://github.com/byuccl/coast
+```
+
+2. You can optionally add images using the same syntax as the news items.  These images should be uploaded to the `images/projects` folder.
+
 ## Checking that the website works
 
 After you save/commit your changes, the website will automatically build.  Your changes will be available at https://byuccl.github.io/ soon after you save.  In Chrome you may need to press **Ctrl+F5** to fully refresh the page.
