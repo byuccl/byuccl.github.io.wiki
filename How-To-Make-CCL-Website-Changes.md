@@ -9,7 +9,9 @@ Each student should have a name and image:
     image: andrew_keller.jpg
 ```
 
-The spacing is important.  Make sure it matches the other students.  The ordering doesn't matter, the students will be sorted by name.
+The spacing is important.  Make sure the spacing and indenting matches the other students.  The ordering doesn't matter, the students will be sorted by name.
+
+The file has different sections for PhD, Masters and Undergraduate students.
 
 2. Upload the student's image to the [images/students](https://github.com/byuccl/byuccl.github.io/tree/master/images/students) folder.
 
