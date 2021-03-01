@@ -40,7 +40,7 @@ The news page is configured to only show the 10 most recent events.
 
 2. Upload the images to the [images/news_\<year\>](https://github.com/byuccl/byuccl.github.io/tree/master/images/news_2019) folder.
 
-## Adding papers
+## Adding Papers
 
 1. Edit the [_data/papers.yaml](https://github.com/byuccl/byuccl.github.io/blob/master/_data/papers.yaml) file.
 
@@ -89,7 +89,7 @@ If the website updates correctly, it will be available at https://ccl.ee.byu.edu
 
 If you want to test out the website locally, you can use git to clone this repo, then run `jekyll serve` to build and run a local webserver for the website.  You can open the website locally at [http://localhost:4000/](http://localhost:4000/).  Anytime you modify a file, Jekyll will automatically update the local website.
 
-You can install Jekyll using `apt install jekyll` (I've tested on Ubuntu and WSL).
+You can install Jekyll using instructions at <https://jekyllrb.com/docs/installation/ubuntu/>
 
 ## Changing the HTML of the website
 
