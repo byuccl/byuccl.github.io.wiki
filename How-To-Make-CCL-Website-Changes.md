@@ -40,6 +40,8 @@ The news page is configured to only show the 10 most recent events.
 
 2. Upload the images to the [images/news_\<year\>](https://github.com/byuccl/byuccl.github.io/tree/master/images/news_2019) folder.
 
+The website also supports adding Youtube videos.  You can look in the YAML file for an example.
+
 ## Adding Papers
 
 1. Edit the [_data/papers.yaml](https://github.com/byuccl/byuccl.github.io/blob/master/_data/papers.yaml) file.
