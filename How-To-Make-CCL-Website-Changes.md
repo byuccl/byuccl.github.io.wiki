@@ -1,3 +1,11 @@
+# Making Website Changes:
+To make changes to the website, please;
+1. Fork the repo
+1. Make your edits in your repo.
+1. Test by running the website with `make serve`
+1. Create a pull request
+
+
 ## Adding Students
  
 1. Edit the [_data/students.yaml](https://github.com/byuccl/byuccl.github.io/blob/master/_data/students.yaml) file.
